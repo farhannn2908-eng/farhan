@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jusfriend 💗</title>
+
+<style>
+*{box-sizing:border-box}
+
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background-color:#ffeaf2;
+ background-image:radial-gradient(#ed9cbb 3px,transparent 4px);
+ background-size:35px 35px;
+ text-align:center;
+ color:white;
+}
+
+.page{
+ min-height:100vh;
+ display:none;
+ justify-content:center;
+ align-items:center;
+ padding:25px;
+}
+
+.page.active{display:flex}
+
+.content{
+ width:100%;
+ max-width:450px;
+ background:linear-gradient(145deg,#ff9c83,#ffb19e);
+ padding:35px 20px;
+ border-radius:25px;
+ box-shadow:0 10px 30px #d68ba477;
+}
+
+.mascot{
+ font-size:85px;
+ animation:float 2s infinite ease-in-out;
+}
+
+@keyframes float{
+ 50%{transform:translateY(-10px)}
+}
+
+h1{
+ font-size:38px;
+ text-shadow:3px 4px #d77d6c;
+ margin:15px 0;
+}
+
+h2{font-size:25px}
+
+p{
+ font-size:19px;
+ line-height:1.5;
+ font-weight:bold;
+}
+
+button{
+ border:none;
+ padding:15px 18px;
+ border-radius:30px;
+ font-weight:bold;
+ font-size:15px;
+ margin:8px;
+ cursor:pointer;
+ background:#ec466d;
+ color:white;
+ box-shadow:0 4px #ce365a;
+}
+
+button:active{transform:scale(.95)}
+
+.no{
+ background:black;
+ box-shadow:0 4px #333;
+}
+
+.next{background:#e94f85}
+
+.small{
+ font-size:13px;
+ margin-top:25px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HALAMAN 1 -->
+<section class="page active" id="p1">
+ <div class="content">
+  <div class="mascot">🐥💗</div>
+  <h1>HI CINTA!</h1>
+  <p>Siap tidakk menerima sesuatu dari aku?</p>
+  <button onclick="go(2)">SIAP BANGETT SAYANGG 💗</button>
+  <button class="no" onclick="nol()">GAMAU, MALES 😒</button>
+  <p class="small">Jusfriend special website ✨</p>
+ </div>
+</section>
+
+<!-- HALAMAN 2 -->
+<section class="page" id="p2">
+ <div class="content">
+  <div class="mascot">🥺🌷</div>
+  <h1>YEAYYY!</h1>
+  <p>Hehehe, makasih sudah mau buka hadiah kecil ini!</p>
+  <p>Ada sesuatu yang mau aku sampaikan nih...</p>
+  <button class="next" onclick="go(3)">LANJUTT ➜</button>
+ </div>
+</section>
+
+<!-- HALAMAN 3 -->
+<section class="page" id="p3">
+ <div class="content">
+  <div class="mascot">🧸💕</div>
+  <h1>BUAT KAMU!</h1>
+  <p>Kamu tahu nggak bedanya kamu sama WiFi?</p>
+  <p>WiFi menghubungkan internet, kalau kamu menghubungkan senyumku. 😭</p>
+  <button class="next" onclick="go(4)">LAGIII ➜</button>
+ </div>
+</section>
+
+<!-- HALAMAN 4 -->
+<section class="page" id="p4">
+ <div class="content">
+  <div class="mascot">🌹💌</div>
+  <h1>SEDIKIT PESAN</h1>
+  <p>Terima kasih sudah menjadi bagian dari cerita indah. Semoga hari-harimu selalu penuh kebahagiaan.</p>
+  <button class="next" onclick="go(5)">BUKA PESAN TERAKHIR 💗</button>
+ </div>
+</section>
+
+<!-- HALAMAN 5 -->
+<section class="page" id="p5">
+ <div class="content">
+  <div class="mascot">🐱💖</div>
+  <h1>THE END!</h1>
+  <p>Jangan lupa senyum hari ini yaa!</p>
+  <p>LOVE YOUU ✨</p>
+  <button onclick="go(1)">BACK ↻</button>
+  <p class="small">Made with 💗 by Jusfriend</p>
+ </div>
+</section>
+
+<script>
+function go(number){
+ document.querySelectorAll(".page").forEach(page=>{
+  page.classList.remove("active");
+ });
+ document.getElementById("p"+number).classList.add("active");
+ window.scrollTo(0,0);
+}
+
+function nol(){
+ alert("YAKIN NIH GAMAU? 😭💗");
+}
+</script>
+
+</body>
+</html>
